@@ -1,5 +1,5 @@
 {
- "_nota": "Descrizioni inglesi per le case che su Kross hanno solo il testo italiano. kross_sync.py non modifica questo file; la build le usa quando su Kross manca l'inglese.",
+ "_nota": "Descrizioni inglesi scritte a mano: hanno sempre la precedenza su Kross (case senza inglese su Kross, o con un testo inglese da correggere). kross_sync.py non modifica questo file.",
  "castelfranco-23": [
   "The Castelfranco apartments, a short walk from the beaches, are ideal for a truly relaxing holiday. They offer comfort and convenience thanks to their closeness to the sea, with parking available on site. Each has 2 bedrooms, a living area with kitchenette and sofa bed, and two bathrooms."
  ],
@@ -70,5 +70,8 @@
   "Main bedroom: a spacious double bedroom.",
   "Second bedroom: a comfortable, roomy bedroom with 3 single beds.",
   "Bathrooms: 2 full bathrooms, for privacy and no waiting."
+ ],
+ "terrazza-sul-borgo": [
+  "Stunning 3rd-floor penthouse boasting the most beautiful panoramic view over the entire main square of Finalborgo. The apartment, featuring an elegant mix of minimal and stately style, is the ideal choice to comfortably accommodate up to 7 people. The interiors consist of a welcoming entrance hall, a spacious eat-in kitchen, hallways, two full bathrooms, and three bedrooms: two large double bedrooms (one of which is enhanced by a convenient private sink in the room) and a twin bedroom with two single beds, plus an additional single sofa bed. The real crown jewel of the property is the vast private terrace, perfectly equipped with a ping pong table and a barbecue to fully enjoy days and evenings outdoors. All utilities are included in the price of the stay."
  ]
 }

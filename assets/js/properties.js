@@ -190,12 +190,12 @@ window.RR_PROPERTIES = [
   },
   {
     id: "terrazza-sul-borgo", name: "La Terrazza sul Borgo", area: "borgo", type: "apartment",
-    guests: null, bedrooms: null, bathrooms: null, pool: false, seaView: false, bike: true,
+    guests: 7, bedrooms: 3, bathrooms: 2, pool: false, seaView: false, bike: true,
     features: ["wifi", "terrace"],
     fromPrice: "", image: "/assets/img/case/terrazza-sul-borgo/copertina.jpg", photos: 33, bookingUrl: "https://italianrivierarent.kross.travel/rivierarent-la-terrazza-sul-borgo", cin: "", citra: "",
     desc: {
-      it: "Terrazza con vista sui tetti di un borgo medievale tra i più belli d'Italia.",
-      en: "Terrace overlooking the rooftops of one of Italy's most beautiful medieval villages."
+      it: "Attico al 3° piano con vista su tutta la piazza di Finalborgo: 3 camere, 2 bagni e un grande terrazzo con ping pong e barbecue.",
+      en: "3rd-floor penthouse overlooking Finalborgo's main square: 3 bedrooms, 2 bathrooms and a large terrace with ping pong and barbecue."
     }
   },
   {

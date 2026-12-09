@@ -59,7 +59,7 @@ window.RR_I18N = {
   "casa-iolanda": "Ruim appartement met 4 slaapkamers en 2 badkamers, op 3 minuten lopen van het strand. Ideaal voor grote gezinnen en groepen.",
   "al-boschetto": "Licht tweekamerappartement met balkon met zeezicht en airco, op 600 m van het strand.",
   "la-vela": "Appartement aan de Via Aurelia in een residence met panoramisch zwembad met uitzicht op zee.",
-  "terrazza-sul-borgo": "Terras met uitzicht over de daken van een van de mooiste middeleeuwse dorpen van Italië.",
+  "terrazza-sul-borgo": "Penthouse op de 3e verdieping met uitzicht over het hele plein van Finalborgo: 3 slaapkamers, 2 badkamers en een groot terras met pingpongtafel en barbecue.",
   "bikers-court": "Gemaakt voor wie naar de Riviera komt om te mountainbiken en buiten actief te zijn.",
   "villa-riders-mansion": "Villa in de heuvels met zwembad en tuin: een oase van rust op een steenworp van de MTB-paden.",
   "lilium": "Studio op 100 m van zee in Pietra Ligure, op de tweede verdieping met lift en een klein terras met zeezicht.",

@@ -124,8 +124,8 @@ def page(lang, p, k, data, parts, en_names, others):
     loc = k.get("locality") or "Liguria"
     typ = T["type"][p["type"]]
     desc = clean_desc((k.get(lang) or {}).get("desc") or [])
-    if lang == "en" and k.get("_en_missing"):
-        desc = k["_en_manual"]
+    if lang == "en" and k.get("_en_manual"):
+        desc = k["_en_manual"]  # testo scritto a mano: vale anche se su Kross c'e' un inglese (es. da correggere)
     short = p["desc"]
     facts = []
     for f in ("guest", "bedroom", "bathroom"):
@@ -309,10 +309,9 @@ def build_houses(root, rendered, write):
         props = [p for p in data["properties"] if p["id"] in kross]
         for p in props:
             k = kross[p["id"]]
-            if lang == "en" and k["_en_missing"]:
-                if p["id"] not in manual:
-                    continue
-                k["_en_manual"] = manual[p["id"]]
+            k["_en_manual"] = manual.get(p["id"])
+            if lang == "en" and k["_en_missing"] and not k["_en_manual"]:
+                continue
             loc = k.get("locality")
             same = [(o, kross[o["id"]].get("locality")) for o in props if o["id"] != p["id"] and kross[o["id"]].get("locality") == loc]
             if len(same) < 3:

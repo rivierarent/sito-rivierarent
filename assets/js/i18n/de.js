@@ -59,7 +59,7 @@ window.RR_I18N = {
   "casa-iolanda": "Geräumige Wohnung mit 4 Schlafzimmern und 2 Bädern, 3 Gehminuten vom Strand. Ideal für große Familien und Gruppen.",
   "al-boschetto": "Helle Zweizimmerwohnung mit Meerblick-Balkon und Klimaanlage, 600 m vom Strand.",
   "la-vela": "Wohnung an der Via Aurelia in einer Anlage mit Panoramapool über dem Meer.",
-  "terrazza-sul-borgo": "Terrasse mit Blick über die Dächer eines der schönsten mittelalterlichen Dörfer Italiens.",
+  "terrazza-sul-borgo": "Penthouse im 3. Stock mit Blick auf den ganzen Hauptplatz von Finalborgo: 3 Schlafzimmer, 2 Bäder und große Terrasse mit Tischtennis und Grill.",
   "bikers-court": "Ideal für alle, die zum Mountainbiken und für Outdoor-Abenteuer an die Riviera kommen.",
   "villa-riders-mansion": "Villa in den Hügeln mit Pool und Garten: eine Oase der Ruhe, nur wenige Schritte von den MTB-Trails.",
   "lilium": "Studio 100 m vom Meer in Pietra Ligure, im zweiten Stock mit Lift und kleiner Terrasse mit Meerblick.",
