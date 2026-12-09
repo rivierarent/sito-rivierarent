@@ -410,6 +410,16 @@ window.RR_PROPERTIES = [
       it: "Villa storica restaurata tra gli ulivi sopra Finale, terrazza vista mare con barbecue e garage per bici.",
       en: "Restored historic villa among olive groves above Finale, sea-view terrace with barbecue and bike garage."
     }
+  },
+  {
+    id: "casa-azzurra", name: "Casa Azzurra", area: "finale", type: "apartment",
+    guests: 4, bedrooms: 1, bathrooms: 1, pool: false, seaView: true, bike: false,
+    features: ["wifi", "ac", "terrace", "washer"],
+    fromPrice: "", image: "/assets/img/case/casa-azzurra/copertina.jpg", photos: 16, bookingUrl: "https://italianrivierarent.kross.travel/casa-azzurra", cin: "IT009029B4R43QJIDF", citra: "009029-LT-3444",
+    desc: {
+      it: "Bilocale ristrutturato nel centro di Finale Ligure, a 15 metri dal mare, con terrazza vista mare arredata: 4 posti letto.",
+      en: "Renovated one-bedroom apartment in central Finale Ligure, 15 metres from the sea, with a furnished sea-view terrace: sleeps 4."
+    }
   }
 ];
 

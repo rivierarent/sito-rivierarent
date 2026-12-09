@@ -704,4 +704,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rivierarent.it/en/homes/villa-montebello/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rivierarent.it/case/villa-montebello/"/>
   </url>
+  <url>
+    <loc>https://rivierarent.it/case/casa-azzurra/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://rivierarent.it/case/casa-azzurra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rivierarent.it/en/homes/casa-azzurra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rivierarent.it/case/casa-azzurra/"/>
+  </url>
+  <url>
+    <loc>https://rivierarent.it/en/homes/casa-azzurra/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://rivierarent.it/case/casa-azzurra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rivierarent.it/en/homes/casa-azzurra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rivierarent.it/case/casa-azzurra/"/>
+  </url>
 </urlset>

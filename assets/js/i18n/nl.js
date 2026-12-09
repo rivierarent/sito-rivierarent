@@ -80,6 +80,7 @@ window.RR_I18N = {
   "stellamarina": "Op zo'n 10 minuten lopen van zee in Finale en vlak bij het station, met balkon en airco.",
   "ortensia": "Ruim en licht in het centrum van Pietra Ligure, met twee balkons en airco: alles op loopafstand.",
   "casa-pace": "Eigen ingang en privétuin in Finale, 3 slaapkamers en 2 badkamers: ideaal voor gezinnen en groepen.",
-  "villa-montebello": "Gerestaureerde historische villa tussen de olijfbomen boven Finale, terras met zeezicht en barbecue, en fietsgarage."
+  "villa-montebello": "Gerestaureerde historische villa tussen de olijfbomen boven Finale, terras met zeezicht en barbecue, en fietsgarage.",
+  "casa-azzurra": "Gerenoveerd tweekamerappartement in het centrum van Finale Ligure, op 15 meter van zee, met gemeubileerd terras met zeezicht: 4 slaapplaatsen."
  }
 };

@@ -8751,5 +8751,266 @@
     ]
    ]
   }
+ },
+ "casa-azzurra": {
+  "checkin": "15:00 - 00:00",
+  "checkout": "10:00",
+  "locality": "Finale Ligure",
+  "postalCode": "17024",
+  "sqm": null,
+  "it": {
+   "desc": [
+    "Casa Azzurra è un bilocale completamente ristrutturato, situato in Via Garibaldi 43, nel cuore di Finale Ligure, a soli 15 metri dal mare, raggiungibile in circa 30 secondi a piedi.",
+    "L'appartamento si trova al secondo piano di un caratteristico palazzo storico finalese, senza ascensore, con scale ripide tipiche degli edifici del centro storico.",
+    "L'ingresso conduce a un piccolo disimpegno e alla zona giorno, composta da cucina e soggiorno in un unico ambiente, con accesso diretto a una splendida terrazza vista mare. Lo spazio esterno è arredato con tavolo e quattro sedie, oltre a un comodo divano angolare, ideale per rilassarsi e godersi momenti all'aperto.",
+    "L'appartamento dispone inoltre di un bagno completamente ristrutturato e di una camera da letto con tre posti letto singoli, composta da un letto a castello e un letto singolo, anch'essa caratterizzata da una piacevole vista mare.",
+    "Sia la zona giorno sia la camera da letto sono dotate di climatizzazione.",
+    "Caratteristiche principali: bilocale completamente ristrutturato; secondo piano senza ascensore; palazzo storico con scale ripide; terrazza arredata con vista mare; camera da letto con 3 posti letto singoli; bagno ristrutturato; climatizzazione nella zona giorno e nella camera; a soli 15 metri dalla spiaggia; posizione centrale, comoda a servizi, negozi e ristoranti; parcheggio privato non disponibile.",
+    "Casa Azzurra è la soluzione ideale per chi desidera trascorrere una vacanza a Finale Ligure a pochi passi dalla spiaggia, con il vantaggio di una terrazza vista mare e della comodità di avere il centro e tutti i principali servizi nelle immediate vicinanze."
+   ],
+   "amenities": [
+    [
+     "icon-kitchen_supplies",
+     "Accessori cucina"
+    ],
+    [
+     "icon-air_conditioning",
+     "Aria condizionata"
+    ],
+    [
+     "icon-air_conditioning",
+     "Aria condizionata in camera"
+    ],
+    [
+     "icon-closets_in_room",
+     "Armadi in stanza"
+    ],
+    [
+     "icon-private_bathroom",
+     "Bagno privato"
+    ],
+    [
+     "icon-linens",
+     "Biancheria da letto"
+    ],
+    [
+     "icon-bidet",
+     "Bidet"
+    ],
+    [
+     "icon-air_conditioning",
+     "Climatizzatore"
+    ],
+    [
+     "icon-kitchen",
+     "Cucina"
+    ],
+    [
+     "icon-full_kitchen",
+     "Cucina completa"
+    ],
+    [
+     "icon-sofa_bed",
+     "Divano"
+    ],
+    [
+     "icon-shower",
+     "Doccia"
+    ],
+    [
+     "icon-stove",
+     "Fornelli"
+    ],
+    [
+     "icon-oven",
+     "Forno"
+    ],
+    [
+     "icon-refrigerator",
+     "Frigorifero"
+    ],
+    [
+     "icon-toilet",
+     "Gabinetto"
+    ],
+    [
+     "icon-wireless_internet_connection",
+     "Internet wireless"
+    ],
+    [
+     "icon-washer",
+     "Lavatrice"
+    ],
+    [
+     "icon-hairdryer",
+     "Phon"
+    ],
+    [
+     "icon-self_controlled_heatingcooling_system",
+     "Riscaldamento"
+    ],
+    [
+     "icon-self_controlled_heatingcooling_system",
+     "Riscaldamento / Condizionatore autonomo"
+    ],
+    [
+     "icon-dining_room",
+     "Sala da pranzo"
+    ],
+    [
+     "icon-tv",
+     "TV"
+    ],
+    [
+     "icon-color_television",
+     "TV a colori"
+    ],
+    [
+     "icon-sea_view",
+     "Vista sull'oceano"
+    ]
+   ],
+   "beds": [
+    [
+     "Camera da letto 1",
+     [
+      "3 x letto singolo"
+     ]
+    ],
+    [
+     "Zona giorno",
+     [
+      "1 x divano letto"
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "desc": [
+    "Casa Azzurra is a fully renovated one-bedroom apartment at Via Garibaldi 43, in the heart of Finale Ligure, just 15 metres from the sea: about 30 seconds on foot.",
+    "The apartment is on the second floor of a characterful historic building in Finale, with no lift and the steep stairs typical of the old town.",
+    "The entrance leads to a small hallway and the living area, with kitchen and lounge in a single open space and direct access to a beautiful sea-view terrace. The terrace is furnished with a table and four chairs plus a comfortable corner sofa, ideal for relaxing outdoors.",
+    "There is also a fully renovated bathroom and a bedroom with three single beds (a bunk bed and a single bed), which also enjoys a lovely sea view.",
+    "Both the living area and the bedroom are air-conditioned.",
+    "Highlights: fully renovated one-bedroom apartment; second floor, no lift; historic building with steep stairs; furnished sea-view terrace; bedroom with 3 single beds; renovated bathroom; air conditioning in the living area and bedroom; just 15 metres from the beach; central location close to services, shops and restaurants; no private parking.",
+    "Casa Azzurra is the ideal choice for a holiday in Finale Ligure a few steps from the beach, with a sea-view terrace and the town centre and all main services right on your doorstep."
+   ],
+   "amenities": [
+    [
+     "icon-kitchen_supplies",
+     "Kitchen supplies"
+    ],
+    [
+     "icon-air_conditioning",
+     "Air conditioning"
+    ],
+    [
+     "icon-air_conditioning",
+     "Air conditioning in rooms"
+    ],
+    [
+     "icon-closets_in_room",
+     "Closets in room"
+    ],
+    [
+     "icon-private_bathroom",
+     "Private bathroom"
+    ],
+    [
+     "icon-linens",
+     "Bed linen"
+    ],
+    [
+     "icon-bidet",
+     "Bidet"
+    ],
+    [
+     "icon-air_conditioning",
+     "Air conditioning"
+    ],
+    [
+     "icon-kitchen",
+     "Kitchen"
+    ],
+    [
+     "icon-full_kitchen",
+     "Full kitchen"
+    ],
+    [
+     "icon-sofa_bed",
+     "Sofa"
+    ],
+    [
+     "icon-shower",
+     "Shower"
+    ],
+    [
+     "icon-stove",
+     "Kitchen stove"
+    ],
+    [
+     "icon-oven",
+     "Oven"
+    ],
+    [
+     "icon-refrigerator",
+     "Refrigerator"
+    ],
+    [
+     "icon-toilet",
+     "Toilet"
+    ],
+    [
+     "icon-wireless_internet_connection",
+     "Wi-Fi"
+    ],
+    [
+     "icon-washer",
+     "Washer"
+    ],
+    [
+     "icon-hairdryer",
+     "Hairdryer"
+    ],
+    [
+     "icon-self_controlled_heatingcooling_system",
+     "Heating system"
+    ],
+    [
+     "icon-self_controlled_heatingcooling_system",
+     "Self-controlled heating/cooling system"
+    ],
+    [
+     "icon-dining_room",
+     "Dining room"
+    ],
+    [
+     "icon-tv",
+     "TV"
+    ],
+    [
+     "icon-color_television",
+     "Color television"
+    ],
+    [
+     "icon-sea_view",
+     "Sea view"
+    ]
+   ],
+   "beds": [
+    [
+     "Bedroom 1",
+     [
+      "3 x single bed"
+     ]
+    ],
+    [
+     "Living area",
+     [
+      "1 x sofa bed"
+     ]
+    ]
+   ]
+  }
  }
 }
