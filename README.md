@@ -8,7 +8,10 @@ Sorgenti statiche di https://rivierarent.it/ (HTML, CSS, JS, immagini), importat
 - `assets/js/properties.js` – elenco delle case (dati, prezzi, numero di foto)
 - `assets/img/case/<id>/` – copertina e galleria di ogni casa
 
-Note: `assets/img/affitta.jpg` e `assets/img/gestiamo.jpg` sono referenziate nel codice ma non presenti sul sito online (404).
+- `404.html` – pagina mostrata quando un indirizzo non esiste
+- `assets/css/fonts.css`, `assets/fonts/` – caratteri ospitati sul sito (nessuna richiesta a Google)
+- `vercel.json` – reindirizzamenti (li scrive la build) e intestazioni di sicurezza
+
 Le cartelle `/anteprime/`, `/cartellone/` e `/offerte-mondiali/` indicate in robots.txt non risultano pubblicate.
 
 ## Lingue della home

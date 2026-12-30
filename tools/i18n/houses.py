@@ -91,7 +91,7 @@ def header_parts(home_html):
     """Prende intestazione, piede, pulsante WhatsApp, banner cookie e script dalla home generata."""
     get = lambda pat: re.search(pat, home_html, re.S).group(0)
     return {
-        "head_fonts": get(r'  <link rel="preconnect" href="https://fonts.googleapis.com">.*?<link rel="stylesheet" href="/alternativa/alt.css">'),
+        "head_fonts": get(r'  <link rel="stylesheet" href="/assets/css/fonts.css">.*?<link rel="stylesheet" href="/alternativa/alt.css">'),
         "header": get(r'  <header class="site-header">.*?</header>'),
         "footer": get(r'  <footer class="site-footer">.*?</footer>'),
         "fab": get(r'  <a class="fab".*?</a>'),

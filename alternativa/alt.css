@@ -544,3 +544,12 @@ html:lang(zh) em, html:lang(ja) em, html:lang(ar) em { font-style: normal; }
   .house-mosaic .gal-open.house-pic:nth-child(n+4) { display: none; }
   .house-others-grid { grid-template-columns: 1fr; }
 }
+.cookie-manage { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+
+/* Contrasto dei testi: almeno 4.5:1 (WCAG AA) */
+.section-deals .kicker { color: #ffeaad; }
+.section-deals .deals-note { color: rgba(255, 255, 255, .95); }
+.deal-main p { color: #fff; }
+.deal-main .deal-vs, .promo-strip b { color: #fff8e4; }
+.section-manage .kicker, .section-bb .bb-price b, .section-bb .bb-card h3 small, .section-bb dd { color: #9a4321; }
+.btn-wa { background: #137a40; }

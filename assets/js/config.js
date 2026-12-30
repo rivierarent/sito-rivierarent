@@ -30,9 +30,9 @@ window.RR_CONFIG = {
   /*
    * Motore di prenotazione Krossbooking (lo stesso calendario sincronizzato
    * dal channel manager con Booking.com, Airbnb, Expedia, Vrbo...).
-   * dateParams: lasciare null finché non si verifica con il supporto Kross
-   * il formato esatto dei parametri di deep-link (date e ospiti).
-   * Esempio, se confermato: { checkin: "date_from", checkout: "date_to", guests: "adults", format: "YYYY-MM-DD" }
+   * search: pagina dei risultati di Kross. Date (AAAA-MM-GG) e ospiti passano nell'indirizzo:
+   * formato verificato il 30/12/2026 su italianrivierarent.kross.travel.
+   * La lingua dei risultati la decide Kross (ricorda l'ultima usata): non si puo' imporre dall'indirizzo.
    */
   booking: {
     // I pulsanti "Prenota" aprono il portale Kross: il vecchio motore v4
@@ -44,7 +44,7 @@ window.RR_CONFIG = {
       nl: "https://italianrivierarent.kross.travel/nl", ar: "https://italianrivierarent.kross.travel/ar"
     },
     portalUrl: { it: "https://italianrivierarent.kross.travel/it", en: "https://italianrivierarent.kross.travel/en" },
-    dateParams: null
+    search: { url: "https://italianrivierarent.kross.travel/book/step1", langs: ["it", "en", "fr", "de", "nl", "ar"] }
   },
 
   /*

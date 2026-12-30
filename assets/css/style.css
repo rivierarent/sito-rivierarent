@@ -370,3 +370,4 @@ form.panel textarea { min-height: 110px; resize: vertical; }
 }
 .card-media .from { position: absolute; left: 14px; top: 44px; z-index: 2; background: #fff; color: var(--ink, #14213d); font-size: .82rem; font-weight: 600; padding: .45em .8em; border-radius: 999px; box-shadow: 0 6px 16px -8px rgba(0, 0, 0, .4); }
 .card-media .from b { color: var(--orange, #e0601f); font-size: 1.05rem; }
+.cookie-manage { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }

@@ -54,15 +54,31 @@
     if (window.fbq && name !== "booking_click") window.fbq("track", "Contact");
   }
 
+  var COOKIE_LABEL = { it: "Gestisci cookie", en: "Manage cookies", fr: "Gérer les cookies", de: "Cookies verwalten", nl: "Cookies beheren", zh: "管理 Cookie", ja: "Cookie を管理", ar: "إدارة ملفات تعريف الارتباط" };
+
   function initConsent() {
     var bar = $("#cookie-bar");
     if (!bar) return;
     var c = getConsent();
-    if (c === "all") { initAnalytics(); return; }
-    if (c === "necessary") return;
-    bar.hidden = false;
-    $("#cookie-accept").addEventListener("click", function () { setConsent("all"); bar.hidden = true; initAnalytics(); });
-    $("#cookie-reject").addEventListener("click", function () { setConsent("necessary"); bar.hidden = true; });
+    if (c === "all") initAnalytics();
+    else if (c !== "necessary") bar.hidden = false;
+    $("#cookie-accept").addEventListener("click", function () {
+      var was = getConsent();
+      setConsent("all"); bar.hidden = true;
+      if (was !== "all") initAnalytics();
+    });
+    $("#cookie-reject").addEventListener("click", function () {
+      var was = getConsent();
+      setConsent("necessary"); bar.hidden = true;
+      if (was === "all") location.reload(); // consenso ritirato: si ricarica senza statistiche e marketing
+    });
+    // Nel piede di ogni pagina: riapre la scelta in qualsiasi momento
+    $$(".legal").forEach(function (el) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "cookie-manage"; b.textContent = COOKIE_LABEL[LANG] || COOKIE_LABEL.en;
+      b.addEventListener("click", function () { bar.hidden = false; $("#cookie-reject").focus(); });
+      el.appendChild(document.createTextNode(" · ")); el.appendChild(b);
+    });
   }
 
   /* ---------- Contatti dinamici da config ---------- */
@@ -116,21 +132,15 @@
   }
 
   /* ---------- Prenotazione ---------- */
-  function fmtDate(iso, fmt) {
-    if (!fmt || fmt === "YYYY-MM-DD") return iso;
-    var p = iso.split("-");
-    return fmt.replace("YYYY", p[0]).replace("MM", p[1]).replace("DD", p[2]);
-  }
-
+  // Senza date apre il portale (o la pagina della casa); con le date apre i risultati di Kross gia' filtrati
   function bookingUrl(base, q) {
-    var dp = C.booking.dateParams;
-    var url = base || engineUrl();
-    if (!dp || !q) return url;
-    var parts = [];
-    if (q.checkin) parts.push(dp.checkin + "=" + encodeURIComponent(fmtDate(q.checkin, dp.format)));
-    if (q.checkout) parts.push(dp.checkout + "=" + encodeURIComponent(fmtDate(q.checkout, dp.format)));
-    if (q.guests && dp.guests) parts.push(dp.guests + "=" + encodeURIComponent(q.guests));
-    return parts.length ? url + (url.indexOf("?") > -1 ? "&" : "?") + parts.join("&") : url;
+    var s = C.booking.search;
+    if (!s || !q || !q.checkin || !q.checkout) return base || engineUrl();
+    var n = Math.max(1, parseInt(q.guests, 10) || 2);
+    var lang = s.langs.indexOf(LANG) > -1 ? LANG : "en";
+    return s.url + "?adults=" + n + "&children=0&rooms=1&guests=" + n + "&n_guests=" + n +
+      "&guests_rooms=" + n + ",0;&kross_lang=" + lang +
+      "&from=" + encodeURIComponent(q.checkin) + "&to=" + encodeURIComponent(q.checkout);
   }
 
   function initSearch() {
