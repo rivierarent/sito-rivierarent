@@ -27,7 +27,7 @@ const descOf = (p) => (I18N && I18N.desc[p.id]) || p.desc[lang] || p.desc.en || 
 // Pagine delle case (generate dalla build per le case con i dati di Kross): italiano e inglese
 const kfile = path.join(ROOT, "tools", "kross", "data.json");
 const kross = fs.existsSync(kfile) ? JSON.parse(fs.readFileSync(kfile, "utf8")) : {};
-const houseUrl = (p) => (kross[p.id] ? (lang === "it" ? "/case/" : "/en/homes/") + p.id + "/" : null);
+const houseUrl = (p) => (kross[p.id] ? (lang === "it" ? "/case/" : lang === "en" ? "/en/homes/" : "/" + lang + "/case/") + p.id + "/" : null);
 const card = w.RR_CARDS.make({
   T: T,
   houseUrl: houseUrl,

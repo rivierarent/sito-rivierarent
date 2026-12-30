@@ -3828,10 +3828,14 @@
       <h2>Live <em>Riviera</em> — <span data-i18n="newsTitle">il giornalino nella tua email</span></h2>
       <p data-i18n="newsSub">Ogni mese il meglio della Riviera. Niente spam, promesso.</p>
     </div>
+    <div>
     <form action="#" id="newsForm">
       <input type="email" required placeholder="name@email.com" aria-label="Email">
       <button class="btn dark" type="submit" data-i18n="subscribe">Iscriviti</button>
     </form>
+      <p id="newsMsg" role="status" style="margin-top:10px;font-size:.92rem"></p>
+      <p style="margin-top:6px;font-size:.85rem"><a href="/privacy.html">Privacy</a></p>
+    </div>
   </div>
 </main>
 
@@ -7245,9 +7249,21 @@ document.querySelectorAll(".rail-nav button").forEach((b) => b.addEventListener(
   document.querySelectorAll("#rail .rail").forEach((r) => r.scrollBy({ left: b.dataset.dir * 320, behavior: "smooth" }));
 }));
 
+/* Iscrizione: si apre l'email già scritta verso l'ufficio (nessun indirizzo viene salvato sul sito).
+   Quando ci sarà un servizio newsletter (es. Brevo), collegare qui il suo modulo. */
+const NEWS_MSG = {
+  it: ["Iscrizione a Riviera News", "Vorrei ricevere Riviera News a questo indirizzo: ", "Si apre la tua email: premi Invia per iscriverti."],
+  fr: ["Inscription à Riviera News", "Je souhaite recevoir Riviera News à cette adresse : ", "Votre messagerie s'ouvre : cliquez sur Envoyer pour vous inscrire."],
+  en: ["Riviera News subscription", "I would like to receive Riviera News at this address: ", "Your email app opens: press Send to subscribe."],
+  de: ["Anmeldung Riviera News", "Ich möchte Riviera News an diese Adresse erhalten: ", "Ihr E-Mail-Programm öffnet sich: Klicken Sie auf Senden, um sich anzumelden."],
+  nl: ["Aanmelding Riviera News", "Ik wil Riviera News op dit adres ontvangen: ", "Je e-mailapp opent: klik op Verzenden om je aan te melden."],
+  zh: ["订阅 Riviera News", "我希望通过此邮箱接收 Riviera News：", "您的邮件应用将打开：点击发送即可订阅。"],
+};
 $("#newsForm").addEventListener("submit", (ev) => {
   ev.preventDefault();
-  ev.target.querySelector("button").textContent = T().thanks;
+  const m = NEWS_MSG[lang] || NEWS_MSG.en;
+  $("#newsMsg").textContent = m[2] + " (info@italianrivierarent.com)";
+  location.href = "mailto:info@italianrivierarent.com?subject=" + encodeURIComponent(m[0]) + "&body=" + encodeURIComponent(m[1] + ev.target.querySelector("input").value);
 });
 
 /* Animazione delle sezioni quando entrano nello schermo */

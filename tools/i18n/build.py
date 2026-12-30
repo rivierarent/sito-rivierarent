@@ -203,7 +203,7 @@ def archive_houses(house_urls):
                 print("tolta la pagina %s" % (pattern % pid))
     vfile = os.path.join(ROOT, "vercel.json")
     conf = json.load(open(vfile, encoding="utf-8")) if os.path.exists(vfile) else {}
-    old = [r for r in conf.get("redirects", []) if not r.get("source", "").startswith(("/case/", "/en/homes/"))]
+    old = [r for r in conf.get("redirects", []) if not r.get("source", "").startswith(tuple(p.split("%s")[0] for p in houses.PATHS.values()))]
     new = []
     for pid in sorted(gone):
         for lang, pattern in houses.PATHS.items():
@@ -229,10 +229,9 @@ def sitemap(house_urls):
     for u in house_urls:
         if u.startswith("/case/"):
             pid = u.split("/")[2]
-            alts = [("it", u), ("en", houses.PATHS["en"] % pid), ("x-default", u)]
-            out.append(url(u, alts))
-            if houses.PATHS["en"] % pid in house_urls:
-                out.append(url(houses.PATHS["en"] % pid, alts))
+            alts = [(houses.HREFLANG.get(l, l), pat % pid) for l, pat in houses.PATHS.items() if pat % pid in house_urls]
+            alts.append(("x-default", u))
+            out += [url(pat % pid, alts) for pat in houses.PATHS.values() if pat % pid in house_urls]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(out) + "\n</urlset>\n")

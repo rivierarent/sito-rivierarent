@@ -11,8 +11,11 @@ import re
 from urllib.parse import quote
 
 SITE = "https://rivierarent.it"
-PATHS = {"it": "/case/%s/", "en": "/en/homes/%s/"}
-HOME = {"it": "/", "en": "/en/"}
+PATHS = {"it": "/case/%s/", "en": "/en/homes/%s/", "fr": "/fr/case/%s/", "de": "/de/case/%s/", "nl": "/nl/case/%s/",
+         "zh": "/zh/case/%s/", "ja": "/ja/case/%s/", "ar": "/ar/case/%s/"}
+HOME = {"it": "/", "en": "/en/", "fr": "/fr/", "de": "/de/", "nl": "/nl/", "zh": "/zh/", "ja": "/ja/", "ar": "/ar/"}
+HREFLANG = {"zh": "zh-Hans"}
+LOCALE = {"it": "it_IT", "en": "en_GB", "fr": "fr_FR", "de": "de_DE", "nl": "nl_NL", "zh": "zh_CN", "ja": "ja_JP", "ar": "ar_AE"}
 
 TXT = {
     "it": {
@@ -42,6 +45,10 @@ TXT = {
         "sqm": "m²", "gallery": "Photo gallery",
     },
 }
+# Francese, tedesco, olandese, cinese, giapponese, arabo: etichette, dotazioni e letti in house_langs.json
+LANG_FILE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "house_langs.json"), encoding="utf-8"))
+for _l, _d in LANG_FILE.items():
+    TXT[_l] = _d["txt"]
 SCHEMA_TYPE = {"apartment": "Apartment", "villa": "House", "house": "House"}
 CIN_PREFIX = re.compile(r"^\s*(?:COD\.?\s*)?CIN\s*:?\s*\S+\s*(?:-\s*(?:COD\.?\s*)?CITR[A]?\s*:?\s*\S+)?\s*", re.I)
 
@@ -62,6 +69,9 @@ def clean_desc(paras):
 
 
 def amenity_labels(k, lang, en_names):
+    if lang in LANG_FILE:
+        tr = LANG_FILE[lang]["amenities"]
+        return sorted({tr[t] for _, t in k["it"]["amenities"]})
     items = k.get(lang, {}).get("amenities") or []
     if lang == "en" and k.get("_en_missing"):
         items = [[i, en_names.get(i, t)] for i, t in k["it"]["amenities"]]
@@ -74,6 +84,12 @@ def amenity_labels(k, lang, en_names):
 
 
 def beds_for(k, lang):
+    if lang in LANG_FILE:
+        tr = LANG_FILE[lang]["beds"]
+        def bt(x):
+            n = re.search(r"\d+", x)
+            return tr[re.sub(r"\d+", "N", x)].replace("N", n.group(0) if n else "")
+        return [[bt(r), [bt(x) for x in items]] for r, items in k["it"]["beds"]]
     beds = k.get(lang, {}).get("beds") or []
     if lang == "en" and k.get("_en_missing"):
         tr = {"Camera da letto": "Bedroom", "Soggiorno": "Living room", "Salotto": "Living room",
@@ -106,12 +122,7 @@ def lang_menu_for(menu_html, pid, langs):
     def fix(m):
         href, hl = m.group(1), m.group(2)
         code = hl.split("-")[0].lower()
-        if hl == "it":
-            new = PATHS["it"] % pid
-        elif hl == "en":
-            new = PATHS["en"] % pid
-        else:
-            new = href + "#case"
+        new = PATHS[code] % pid if code in PATHS else href + "#case"
         return '<a href="%s" hreflang="%s"' % (new, hl)
     return re.sub(r'<a href="([^"]+)" hreflang="([^"]+)"', fix, menu_html)
 
@@ -217,12 +228,12 @@ def page(lang, p, k, data, parts, en_names, others):
         return o
     ld = prune(ld)
 
-    alt = "\n".join('  <link rel="alternate" hreflang="%s" href="%s%s">' % (h, SITE, PATHS[h] % pid) for h in ("it", "en"))
+    alt = "\n".join('  <link rel="alternate" hreflang="%s" href="%s%s">' % (HREFLANG.get(h, h), SITE, PATHS[h] % pid) for h in PATHS)
     alt += '\n  <link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE, PATHS["it"] % pid)
     og_img = SITE + (pics[0] if pics else "/assets/img/og-image.jpg")
 
     return """<!doctype html>
-<html lang="{lang}">
+<html lang="{hl}"{dir}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -276,7 +287,7 @@ def page(lang, p, k, data, parts, en_names, others):
 </body>
 </html>
 """.format(
-        lang=lang, title=esc(title), meta=esc(meta), url=url, alt=alt, locale="it_IT" if lang == "it" else "en_GB",
+        lang=lang, title=esc(title), meta=esc(meta), url=url, alt=alt, locale=LOCALE[lang], hl=HREFLANG.get(lang, lang), dir=' dir="rtl"' if lang == "ar" else "",
         og_img=og_img, fonts=parts["head_fonts"], ld=json.dumps(ld, ensure_ascii=False, indent=1), skip=parts["skip"],
         header=header, home=HOME[lang], t_home=t["home"], t_homes=t["homes"], name=esc(p["name"]), typ=esc(typ), loc_e=esc(loc),
         area=esc(T["area"][p["area"]]), facts=" · ".join(esc(f) for f in facts),
@@ -301,9 +312,9 @@ def build_houses(root, rendered, write):
             for icon, name in k["en"]["amenities"]:
                 en_names.setdefault(icon, name)
     urls = []
-    for lang in ("it", "en"):
+    for lang in PATHS:
         data = rendered[lang]
-        home_html = open(os.path.join(root, HOME[lang].strip("/"), "index.html") if lang == "en" else os.path.join(root, "index.html"), encoding="utf-8").read()
+        home_html = open(os.path.join(root, HOME[lang].strip("/"), "index.html") if lang != "it" else os.path.join(root, "index.html"), encoding="utf-8").read()
         parts = header_parts(home_html)
         data["waIntro"] = data.get("waIntro") or ""
         props = [p for p in data["properties"] if p["id"] in kross]

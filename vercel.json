@@ -11,6 +11,36 @@
       "permanent": false
     },
     {
+      "source": "/fr/case/acquamarina{/}?",
+      "destination": "/fr/#case",
+      "permanent": false
+    },
+    {
+      "source": "/de/case/acquamarina{/}?",
+      "destination": "/de/#case",
+      "permanent": false
+    },
+    {
+      "source": "/nl/case/acquamarina{/}?",
+      "destination": "/nl/#case",
+      "permanent": false
+    },
+    {
+      "source": "/zh/case/acquamarina{/}?",
+      "destination": "/zh/#case",
+      "permanent": false
+    },
+    {
+      "source": "/ja/case/acquamarina{/}?",
+      "destination": "/ja/#case",
+      "permanent": false
+    },
+    {
+      "source": "/ar/case/acquamarina{/}?",
+      "destination": "/ar/#case",
+      "permanent": false
+    },
+    {
       "source": "/case/rustico-del-borgo{/}?",
       "destination": "/#case",
       "permanent": false
@@ -21,6 +51,36 @@
       "permanent": false
     },
     {
+      "source": "/fr/case/rustico-del-borgo{/}?",
+      "destination": "/fr/#case",
+      "permanent": false
+    },
+    {
+      "source": "/de/case/rustico-del-borgo{/}?",
+      "destination": "/de/#case",
+      "permanent": false
+    },
+    {
+      "source": "/nl/case/rustico-del-borgo{/}?",
+      "destination": "/nl/#case",
+      "permanent": false
+    },
+    {
+      "source": "/zh/case/rustico-del-borgo{/}?",
+      "destination": "/zh/#case",
+      "permanent": false
+    },
+    {
+      "source": "/ja/case/rustico-del-borgo{/}?",
+      "destination": "/ja/#case",
+      "permanent": false
+    },
+    {
+      "source": "/ar/case/rustico-del-borgo{/}?",
+      "destination": "/ar/#case",
+      "permanent": false
+    },
+    {
       "source": "/case/villa-orizzonte{/}?",
       "destination": "/#case",
       "permanent": false
@@ -28,6 +88,36 @@
     {
       "source": "/en/homes/villa-orizzonte{/}?",
       "destination": "/en/#case",
+      "permanent": false
+    },
+    {
+      "source": "/fr/case/villa-orizzonte{/}?",
+      "destination": "/fr/#case",
+      "permanent": false
+    },
+    {
+      "source": "/de/case/villa-orizzonte{/}?",
+      "destination": "/de/#case",
+      "permanent": false
+    },
+    {
+      "source": "/nl/case/villa-orizzonte{/}?",
+      "destination": "/nl/#case",
+      "permanent": false
+    },
+    {
+      "source": "/zh/case/villa-orizzonte{/}?",
+      "destination": "/zh/#case",
+      "permanent": false
+    },
+    {
+      "source": "/ja/case/villa-orizzonte{/}?",
+      "destination": "/ja/#case",
+      "permanent": false
+    },
+    {
+      "source": "/ar/case/villa-orizzonte{/}?",
+      "destination": "/ar/#case",
       "permanent": false
     }
   ],
