@@ -341,6 +341,8 @@ def build():
         page = fill(page, code, tr["ui"]["langLabel"], rendered[tr_code])
         page = page.replace('  <script src="/assets/js/main.js"></script>',
                             '  <script src="/assets/js/i18n/%s.js"></script>\n  <script src="/assets/js/main.js"></script>' % tr_code, 1)
+        for doc in ("privacy", "termini"):  # queste due pagine sono in italiano e inglese
+            page = page.replace('href="/%s.html"' % doc, 'href="/%s.html#en"' % doc)
         write(path.strip("/") + "/index.html", page)
 
     # 4) pagine delle singole case (italiano e inglese), sitemap e scheda del sito per gli assistenti AI

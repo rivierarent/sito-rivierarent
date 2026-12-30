@@ -44,6 +44,13 @@
     }
   }
 
+  // Visite del sito (Vercel Web Analytics): conta le pagine viste senza cookie, quindi non serve il consenso
+  function initVisits() {
+    if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    loadScript("/_vercel/insights/script.js");
+  }
+
   // Eventi: booking_click, whatsapp_click, phone_click, email_click, contact_form
   function track(name, params) {
     params = params || {};
@@ -504,5 +511,6 @@
     initContactForm();
     initUI();
     initConsent();
+    initVisits();
   });
 })();
