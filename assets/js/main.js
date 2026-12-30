@@ -144,10 +144,8 @@
     var s = C.booking.search;
     if (!s || !q || !q.checkin || !q.checkout) return base || engineUrl();
     var n = Math.max(1, parseInt(q.guests, 10) || 2);
-    var lang = s.langs.indexOf(LANG) > -1 ? LANG : "en";
-    return s.url + "?adults=" + n + "&children=0&rooms=1&guests=" + n + "&n_guests=" + n +
-      "&guests_rooms=" + n + ",0;&kross_lang=" + lang +
-      "&from=" + encodeURIComponent(q.checkin) + "&to=" + encodeURIComponent(q.checkout);
+    return (s[LANG] || s.en) + "?from=" + encodeURIComponent(q.checkin) + "&to=" + encodeURIComponent(q.checkout) +
+      "&guests_rooms=" + n + ",0;";
   }
 
   function initSearch() {
