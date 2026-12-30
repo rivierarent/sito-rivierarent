@@ -18,8 +18,9 @@ window.RR_CONFIG = {
     whatsapp: "393534762946", // numero senza + e spazi, per wa.me
     email: "info@italianrivierarent.com",
     address: "Via Brunenghi 87/100, 17024 Finale Ligure (SV)",
-    mapsUrl: "https://maps.google.com/?q=Via+Brunenghi+87+Finale+Ligure",
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Italian+Riviera+Rent+Finale+Ligure&query_place_id=ChIJ4wzQXvHYXyARVBHRoqHHhrU", // scheda Google dell'ufficio,
     hours: { it: "Tutti i giorni 9:00–12:30 · 15:00–18:00", en: "Every day 9:00–12:30 · 15:00–18:00" },
+    google: "https://www.google.com/maps/search/?api=1&query=Italian+Riviera+Rent+Finale+Ligure&query_place_id=ChIJ4wzQXvHYXyARVBHRoqHHhrU", // icona Google (mappa e recensioni)
     facebook: "https://www.facebook.com/Italianrivierarent/",
     // Social: incollare l'indirizzo completo del profilo. Vuoto = non compare sul sito.
     instagram: "", // es. "https://www.instagram.com/rivierarent/"
