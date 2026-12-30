@@ -292,6 +292,7 @@
   /* ---------- UI: menu, header, animazioni, contatori ---------- */
   function initUI() {
     var header = $(".site-header");
+    if (!header) return; // pagine semplici (privacy, termini): niente menu
     var toggle = $(".nav-toggle");
     var nav = $("#nav");
     var bar = $(".progress");
